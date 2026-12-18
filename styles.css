@@ -175,3 +175,20 @@ nav a:hover, .nav-github:hover, .plain:hover, .project-link:hover { text-decorat
   .campus-gallery { margin-top: 16px; }
   .leadership-featured .campus-photo { aspect-ratio: 4 / 3; }
 }
+
+/* International experience — featured programme */
+.international-card { border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; margin-bottom: 24px; }
+.international-copy { padding: 26px 30px 22px; }
+.international-copy .project-type { margin-bottom: 10px; }
+.international-copy h3 { font: 500 clamp(27px, 3vw, 36px)/1.13 Georgia, serif; letter-spacing: -.7px; margin: 0 0 8px; }
+.international-role { color: var(--green); font-weight: 650; margin: 0 0 12px; font-size: 16px; }
+.international-copy p:last-child { color: var(--muted); font-size: 16px; margin: 0; max-width: 780px; }
+.international-media { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; padding: 0 30px 25px; }
+.international-media figure { margin: 0; min-width: 0; }
+.international-media img, .international-media video { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: contain; border-radius: 9px; background: var(--sage); }
+.international-media video { background: #263b32; }
+.international-media figcaption { font-size: 13px; color: var(--muted); padding-top: 9px; }
+@media(max-width:660px) {
+  .international-copy { padding: 21px 20px 18px; }
+  .international-media { grid-template-columns: 1fr; padding: 0 20px 20px; gap: 18px; }
+}
