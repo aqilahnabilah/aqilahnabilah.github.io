@@ -86,15 +86,11 @@ nav a:hover, .nav-github:hover, .plain:hover, .project-link:hover { text-decorat
 .sams-visual figure { margin: 0; display: flex; align-items: center; flex-direction: column; gap: 5px; }
 .sams-visual img { height: 242px; width: auto; border: 3px solid #283730; border-radius: 13px; box-shadow: 0 6px 12px #27372e1c; }
 .sams-visual figcaption { font-size: 11px; color: var(--muted); font-weight: 600; }
-.sweet-visual { background: var(--cream); padding: 22px 32px; }
-.sweet-inner { background: #fffdf7; border: 1px solid #e0d3c1; border-radius: 11px; padding: 16px 20px; width: min(100%, 365px); }
-.sweet-brand { font: 500 26px Georgia, serif; color: #755337; margin: 0 0 12px; }
-.sweet-brand span { display: block; font: 12px Arial, sans-serif; color: #76695d; margin-top: 2px; }
-.inventory-item { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-top: 1px solid #e8dfd2; }
-.inventory-item > span { width: 27px; height: 27px; background: #f1e6d7; border-radius: 4px; display: grid; place-items: center; color: #795935; font-weight: bold; }
-.inventory-item strong, .inventory-item small { display: block; }
-.inventory-item strong { font-size: 13px; }
-.inventory-item small { font-size: 11px; color: #6d655b; }
+.sweet-visual { background: var(--cream); padding: 22px; }
+.sweet-visual figure { margin: 0; width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 9px; }
+.sweet-visual a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid #ded4ca; box-shadow: 0 5px 14px #4d342416; }
+.sweet-visual img { width: 100%; height: auto; max-height: 238px; object-fit: contain; background: #fff; }
+.sweet-visual figcaption { text-align: center; color: var(--muted); font-size: 11px; font-weight: 600; }
 .about-section { background: #e9eee7; border-block: 1px solid var(--line); padding: 55px 0; }
 .about-grid { display: grid; gap: 36px 58px; grid-template-columns: 1fr 1.15fr; }
 .about-copy p { font-size: 15px; color: var(--muted); max-width: 500px; }
