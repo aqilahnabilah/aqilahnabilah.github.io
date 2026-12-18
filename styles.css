@@ -86,10 +86,10 @@ nav a:hover, .nav-github:hover, .plain:hover, .project-link:hover { text-decorat
 .sams-visual figure { margin: 0; display: flex; align-items: center; flex-direction: column; gap: 5px; }
 .sams-visual img { height: 242px; width: auto; border: 3px solid #283730; border-radius: 13px; box-shadow: 0 6px 12px #27372e1c; }
 .sams-visual figcaption { font-size: 11px; color: var(--muted); font-weight: 600; }
-.sweet-visual { background: var(--cream); padding: 22px; }
-.sweet-visual figure { margin: 0; width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 9px; }
-.sweet-visual a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid #ded4ca; box-shadow: 0 5px 14px #4d342416; }
-.sweet-visual img { width: 100%; height: auto; max-height: 238px; object-fit: contain; background: #fff; }
+.sweet-visual { background: var(--cream); padding: 22px; flex: 0 0 auto; overflow: hidden; }
+.sweet-visual figure { margin: 0; width: 100%; max-width: 420px; min-width: 0; display: grid; gap: 9px; }
+.sweet-visual a { display: block; width: 100%; aspect-ratio: 2048 / 1145; position: relative; border-radius: 8px; overflow: hidden; border: 1px solid #ded4ca; box-shadow: 0 5px 14px #4d342416; background: #fff; }
+.sweet-visual img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: 100%; object-fit: contain; }
 .sweet-visual figcaption { text-align: center; color: var(--muted); font-size: 11px; font-weight: 600; }
 .about-section { background: #e9eee7; border-block: 1px solid var(--line); padding: 55px 0; }
 .about-grid { display: grid; gap: 36px 58px; grid-template-columns: 1fr 1.15fr; }
