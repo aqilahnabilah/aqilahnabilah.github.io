@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>
+    // Keep the shared portfolio URL clean without reloading the page.
+    (function () {
+      const url = new URL(window.location.href);
+      if (url.searchParams.get("utm_source") === "chatgpt.com") {
+        url.searchParams.delete("utm_source");
+        window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+      }
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Aqilah Nabilah Mohd Hilmy — Software Engineering undergraduate at UMPSA. Web and mobile projects, software testing and internship information.">
   <meta name="theme-color" content="#f8f7f2">
