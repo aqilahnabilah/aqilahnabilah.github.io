@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aqilah Nabilah Mohd Hilmy — Software Engineering undergraduate at UMPSA. Web and mobile projects, software testing and internship information.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Aqilah Nabilah | Software Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="wordmark" href="#home" aria-label="Aqilah Nabilah home">aqilah<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-github" href="https://github.com/aqilahnabilah">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero wrap">
+      <div class="hero-content">
+        <p class="eyebrow">SOFTWARE ENGINEERING UNDERGRADUATE</p>
+        <h1>Hi, I'm<br><span>Aqilah Nabilah.</span></h1>
+        <p class="intro">I'm a final-year Software Engineering student at UMPSA. I enjoy building web and mobile applications and working through the details that make them useful and reliable.</p>
+        <div class="hero-links">
+          <a class="primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="plain" href="https://www.linkedin.com/in/aqilah-nabilah-mohd-hilmy-16690a269/">LinkedIn ↗</a>
+        </div>
+      </div>
+      <aside class="intro-card" aria-label="Internship availability and education">
+        <div class="availability"><span aria-hidden="true"></span> Seeking an internship</div>
+        <h2>Let's build<br>something useful.</h2>
+        <dl>
+          <div><dt>Availability</dt><dd>22 Feb – 7 Aug 2027<br><small>24-week industrial training</small></dd></div>
+          <div><dt>Education</dt><dd>UMPSA<br><small>Bachelor of Computer Science<br>(Software Engineering) with Honours</small></dd></div>
+          <div><dt>Interests</dt><dd>Web, mobile and software QA</dd></div>
+        </dl>
+      </aside>
+    </section>
+    <section id="projects" class="section wrap">
+      <div class="section-heading">
+        <h2>My projects</h2>
+        <p>Selected academic work and my individual contributions.</p>
+      </div>
+      <article class="project featured" aria-labelledby="mindhub-title">
+        <div class="project-copy">
+          <p class="project-type">FINAL YEAR PROJECT · IN DEVELOPMENT</p>
+          <h3 id="mindhub-title">MindHub</h3>
+          <p class="project-sub">School Counselling &amp; Student Wellbeing System</p>
+          <p>A web-based application to help school counsellors manage their services and give students easier access to wellbeing support.</p>
+          <ul class="contribution">
+            <li>Built role-based workflows for students, counsellors and school management.</li>
+            <li>Developed appointment, mood tracking, counselling record and assessment features.</li>
+            <li>Worked on database design and incorporated school counsellor feedback.</li>
+          </ul>
+          <div class="tags" aria-label="Technologies"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Blade</span></div>
+          <p class="note">Private repository. Demonstrations use dummy or anonymised records.</p>
+        </div>
+        <div class="mindhub-visual" aria-label="MindHub system overview">
+          <div class="mindhub-brand"><span class="mindhub-mark" aria-hidden="true">M</span><div><strong>MindHub</strong><small>School wellbeing &amp; counselling</small></div></div>
+          <div class="role-block"><div class="role-number">S</div><div><strong>Student</strong><p>Mood check-ins, appointments, assessment tasks</p></div></div>
+          <div class="role-block"><div class="role-number">C</div><div><strong>Counsellor</strong><p>Student profiles, counselling records, assessments</p></div></div>
+          <div class="role-block"><div class="role-number">M</div><div><strong>Management</strong><p>School overview, staff workflow, reports</p></div></div>
+          <p class="visual-caption">System roles and workflows</p>
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="project small-project" aria-labelledby="sams-title">
+          <div class="sams-visual">
+            <figure>
+              <img src="assets/sams-student.webp" alt="Actual SAMS student dashboard with co-curriculum menu" width="728" height="1600" loading="lazy">
+              <figcaption>Student</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/sams-adab.webp" alt="Actual SAMS Pusat ADAB dashboard with Verify Claims and Add Module" width="728" height="1600" loading="lazy">
+              <figcaption>Pusat ADAB</figcaption>
+            </figure>
+          </div>
+          <div class="project-copy">
+            <p class="project-type">ACADEMIC GROUP PROJECT</p>
+            <h3 id="sams-title">SAMS</h3>
+            <p class="project-sub">Student &amp; Academic Management System</p>
+            <p>I developed the Manage Co-curriculum module, from module registration and student credit claims to verification by Pusat ADAB.</p>
+            <ul class="contribution">
+              <li>Implemented the four-module eligibility rule and duplicate claim checks.</li>
+              <li>Built claim review, approval/rejection, and credit tracking.</li>
+            </ul>
+            <div class="tags"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+            <a class="project-link" href="https://github.com/aqilahnabilah/sams-app">GitHub repository ↗</a>
+          </div>
+        </article>
+        <article class="project small-project" aria-labelledby="sweetbites-title">
+          <div class="sweet-visual" aria-label="Ingredient stock module functions">
+            <div class="sweet-inner">
+              <p class="sweet-brand">SweetBites<span>Inventory System</span></p>
+              <div class="inventory-item"><span aria-hidden="true">+</span><div><strong>Ingredient stock</strong><small>Add, update and view records</small></div></div>
+              <div class="inventory-item"><span aria-hidden="true">✓</span><div><strong>Input validation</strong><small>Check stock data before saving</small></div></div>
+              <div class="inventory-item"><span aria-hidden="true">↻</span><div><strong>Wastage</strong><small>Record expired and damaged stock</small></div></div>
+              <p class="visual-caption">My assigned module</p>
+            </div>
+          </div>
+          <div class="project-copy">
+            <p class="project-type">ACADEMIC GROUP PROJECT</p>
+            <h3 id="sweetbites-title">SweetBites</h3>
+            <p class="project-sub">Cake Shop Inventory System</p>
+            <p>I worked on Manage Ingredient Stock, including ingredient records, input validation, stock updates and wastage.</p>
+            <ul class="contribution">
+              <li>Connected ingredient management to a MySQL database.</li>
+              <li>Carried out functional, usability and performance testing for my module.</li>
+            </ul>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+            <a class="project-link" href="https://github.com/ctnajwa/SQA_1AG1">Group repository ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="section about-section">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2>A little about me</h2>
+          <p>My degree has given me the opportunity to work on real problems, from gathering requirements and designing systems to developing and testing applications with my teammates.</p>
+          <p>I also enjoy organising programmes and working with people. Alongside my studies, I've held leadership roles in student committees and helped coordinate an international mobility programme in Kobe, Japan.</p>
+        </div>
+        <div class="experience">
+          <h3>Education &amp; experience</h3>
+          <div class="experience-row"><span>2023–2027</span><div><strong>Universiti Malaysia Pahang Al-Sultan Abdullah</strong><p>Bachelor of Computer Science (Software Engineering) with Honours · CGPA 3.45</p></div></div>
+          <div class="experience-row"><span>2025–2026</span><div><strong>President, PEKA DHUAM</strong><p>Residential college student committee</p></div></div>
+          <div class="experience-row"><span>2025</span><div><strong>Programme Director</strong><p>International Mobility Programme, Kobe, Japan</p></div></div>
+        </div>
+        <div class="skills">
+          <h3>Technical skills</h3>
+          <div class="skills-grid">
+            <div><h4>Web &amp; mobile</h4><p>PHP, JavaScript, Laravel, Flutter, Dart, HTML, CSS</p></div>
+            <div><h4>Databases &amp; tools</h4><p>MySQL, SQLite, Firebase, Git, GitHub, Android Studio, VS Code</p></div>
+            <div><h4>Software engineering</h4><p>Requirements analysis, UML, ERD, functional testing, usability testing, performance testing</p></div>
+          </div>
+        </div>
+        <div class="certificates">
+          <h3>Training &amp; certificates</h3>
+          <div class="experience-row"><span>2026</span><div><strong>Integrated Business Processing Using SAP</strong><p>Certificate of Participation · Faculty of Computing, UMPSA</p></div></div>
+          <div class="experience-row"><span>2025</span><div><strong>Educational Visit to Kobe University Program</strong><p>Certificate of Participation · Kobe University, Japan</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact-section wrap">
+      <div>
+        <h2>Let's connect.</h2>
+        <p>I'm open to software development, mobile development, QA and related IT internship opportunities.</p>
+      </div>
+      <div class="contact-links">
+        <a class="primary" href="https://www.linkedin.com/in/aqilah-nabilah-mohd-hilmy-16690a269/">Contact on LinkedIn ↗</a>
+        <a class="plain" href="https://github.com/aqilahnabilah">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Aqilah Nabilah binti Mohd Hilmy</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
